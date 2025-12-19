@@ -1,0 +1,20 @@
+{
+	"Conditions": [
+		[
+			{
+				"Attribute": "company",
+				"operator": "=",
+				"Values": "Tata",
+				"ValueType": "String"
+			}
+		],
+		[
+			{
+				"Attribute": "iden_type",
+				"operator": "=",
+				"Values": "Employee",
+				"ValueType": "String"
+			}
+		]
+	]
+}
